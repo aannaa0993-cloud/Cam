@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hand Gesture FX</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="stage">
+    <video id="webcam" autoplay playsinline muted></video>
+    <canvas id="fxCanvas"></canvas>
+
+    <div class="hud">
+      <div id="statusText" class="badge">Menyiapkan kamera &amp; model...</div>
+      <div id="gestureText" class="badge">Gestur: -</div>
+    </div>
+
+    <div class="legend">
+      <span>👎 Hujan</span>
+      <span>🤟 Love / Sign</span>
+      <span>🖐️ Lampu Sorot</span>
+      <span>✌️ Bintang / Sparkle</span>
+      <span>👍 Gelembung</span>
+    </div>
+  </main>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
